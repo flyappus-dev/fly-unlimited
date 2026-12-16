@@ -1,0 +1,20 @@
+---
+interface Props {
+  slotName: string;
+  image: string;
+  alt: string;
+  side?: "left" | "right";
+  id?: string;
+  dense?: boolean;
+  position?: string;
+}
+const {slotName, image, alt, side="left", id, dense=false, position="center"} = Astro.props;
+const dimensions: Record<string, [number, number]> = {"fly-editorial-camera.webp": [941, 1672], "fly-editorial-design.webp": [941, 1672], "fly-editorial-cafe.webp": [1024, 1536], "fly-editorial-surf.webp": [1122, 1402], "fly-editorial-collaboration.webp": [941, 1672]};
+const [width,height] = dimensions[image.split("/").pop() ?? ""] ?? [1365,2048];
+---
+<section class:list={["editorial-section", side==="right" && "editorial-section--right", dense && "editorial-section--dense"]} id={id}>
+  <div class="editorial-copy"><slot /></div>
+  <figure class="editorial-media" data-photo-slot={slotName} style={`--photo-position:${position}`}>
+    <img src={image} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
+  </figure>
+</section>
