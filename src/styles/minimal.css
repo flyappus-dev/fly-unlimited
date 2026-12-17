@@ -93,3 +93,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-se
  .editorial-copy .min-row h3{font-size:23px}
  .editorial-copy .min-row p{font-size:16px}
 }
+
+/* V4.1 chapter break */
+.fly-campaign .min-hero + .editorial-section{position:relative;border-top:1px solid #dededb;margin-top:clamp(28px,4vw,64px);padding-top:clamp(44px,6vw,90px)}
+.fly-campaign .min-hero + .editorial-section::before{content:"";position:absolute;top:-2px;left:50%;transform:translateX(-50%);width:44px;height:3px;background:#111;pointer-events:none}
+@media(min-width:761px){
+.min-hero:has(#explore-title) .min-copy,.min-hero:has(#livetime-title) .min-copy{grid-column:2;grid-row:1}
+.min-hero:has(#explore-title) .min-photo,.min-hero:has(#livetime-title) .min-photo{grid-column:1;grid-row:1}
+}
