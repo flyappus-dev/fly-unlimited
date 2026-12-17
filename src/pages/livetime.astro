@@ -18,21 +18,21 @@ const modes=[
 ];
 ---
 <MinimalLayout title="LiveTime — FLY Unlimited" description="Where the FLY happens. From connection to completion.">
-<main class="fly-campaign" id="main">
+<main class="fly-campaign page-livetime" id="main">
 <section class="min-hero" aria-labelledby="livetime-title"><div class="min-copy"><h1 id="livetime-title">Where the FLY happens.</h1><p>LiveTime gives both sides one shared place for the plan, progress and completion.</p><a class="min-cta" href={appStoreUrl} target="_blank" rel="noopener noreferrer">Download FLY</a><a class="min-link" href="/how-it-works/">See how FLY works ↗</a></div><div class="min-photo"><img src="/campaign/fly-editorial-collaboration.webp" alt="People collaborating on a photography project" fetchpriority="high" /></div></section>
-<EditorialSection slotName="livetime-intro" image="/campaign/fly-editorial-collaboration.webp" alt="Three people collaborating on a photography project at a studio table" position="center 75%" side="left">
-<h2>From yes to done.</h2><p>A marketplace should not disappear the moment the work begins. Both sides can see what happens next, what changed, and when the FLY is complete.</p><div class="min-flow" aria-label="Example transaction lifecycle"><span>Plan</span><span>In progress</span><span>Review</span><span>Complete</span></div>
+<EditorialSection slotName="livetime-intro" image="/campaign/fly-editorial-connection.webp" alt="Two people examining a vintage camera together" position="center 75%" side="left">
+<h2>From yes to done.</h2><p>See what happens next, track changes and confirm completion together.</p><div class="min-flow" aria-label="Example transaction lifecycle"><span>Plan</span><span>In progress</span><span>Review</span><span>Complete</span></div>
 </EditorialSection>
 <hr class="min-divider" /><EditorialSection slotName="livetime-stages" image="/campaign/fly-editorial-design.webp" alt="Three people reviewing design sketches together in a sunlit studio" position="center 75%" side="right" id="livetime-stages" dense={true}>
-<h2>Keep the FLY together.</h2>
+<h2>Every stage, connected.</h2>
 <div class="min-rows">{stages.map(([name,text])=><article class="min-row"><h3>{name}.</h3><p>{text}</p></article>)}</div>
 </EditorialSection>
 <hr class="min-divider" /><EditorialSection slotName="livetime-modes" image="/campaign/fly-editorial-surf.webp" alt="A surfboard leaning against a sunlit wall beneath palm shadows" side="left" id="livetime-modes" dense={true}>
-<h2>The work changes.<br />LiveTime changes with it.</h2><p>A delivery does not happen like a photo shoot. Each FLY needs its own context.</p>
+<h2>Built around your FLY.</h2><p>Each FLY has a flow suited to its needs.</p>
 <div class="min-rows">{modes.map(([name,text])=><article class="min-row"><h3>{name}</h3><p>{text}</p></article>)}</div>
 </EditorialSection>
 <hr class="min-divider" /><EditorialSection slotName="livetime-completion" image="/campaign/fly-editorial-camera.webp" alt="Two people examining a vintage camera in a workshop" position="center 75%" side="right">
-<h2>Done should mean done.</h2><p>Review what happened, confirm completion and leave the FLY with a clear ending.</p><a class="min-link" href="/explore/">Explore FLY ↗</a>
+<h2>A clear finish.</h2><p>Review the result and confirm completion together.</p><a class="min-link" href="/explore/">Explore FLY ↗</a>
 </EditorialSection>
 <hr class="min-divider" /><section class="min-section min-close"><h2>Connect.<br />Then make it happen.</h2><a class="min-cta" href={appStoreUrl} target="_blank" rel="noopener noreferrer">Download FLY</a></section>
 </main>

@@ -12,13 +12,13 @@ const steps = [
 ];
 ---
 <MinimalLayout title="How FLY works — FLY Unlimited" description="Create a FLY, connect, coordinate it live, and complete it.">
-<main class="fly-campaign" id="main">
+<main class="fly-campaign page-how-it-works" id="main">
 <section class="min-hero" aria-labelledby="how-title"><div class="min-copy"><h1 id="how-title">How to FLY.</h1><p>Create a FLY, connect, coordinate it live, and complete it.</p><a class="min-cta" href="#guide-start">Start the guide</a></div><div class="min-photo"><img src="/campaign/fly-editorial-work.webp" alt="A woman working in a sunlit creative studio" fetchpriority="high" /></div></section>
 <EditorialSection slotName="guide-start" image="/campaign/fly-editorial-flowers.webp" alt="A florist arranging flowers" side="left" id="guide-start">
-<h2>Just ask what you need.</h2><p>Write your Ask in your own words. FLY suggests a category, and you can change it before you continue.</p><p class="min-quote">“I need a photographer for a music video recording session.”</p>
+<h2>Start with an Ask.</h2><p>Describe what you need. Review or change the suggested category.</p><p class="min-quote">“I need a photographer for a music video recording session.”</p>
 </EditorialSection>
 <hr class="min-divider" />
-<section class="min-section compact"><h2>The steps.</h2><p>Swipe or use the arrows to move through the guide.</p></section>
+<section class="min-section compact"><h2>Six steps.</h2><p>Swipe or use the arrows.</p></section>
 <section class="min-steps" aria-label="Six steps of FLY" data-steps>
 <div class="min-step-track" tabindex="0" aria-label="Swipe through the six steps">
 {steps.map((step,index)=><article class="min-step" id={step.id} aria-label={`Step ${index+1} of 6`}><div><p class="min-step-label">{index+1} / 6</p><h3>{step.title}</h3><p>{step.text}</p></div><div>{step.image ? <img src={step.image} alt={step.alt} loading="lazy" /> : <p class="min-quote">{step.example}</p>}</div></article>)}
@@ -27,10 +27,10 @@ const steps = [
 </section>
 <hr class="min-divider" />
 <EditorialSection slotName="guide-categories" image="/campaign/fly-editorial-surf.webp" alt="A surfboard leaning against a sunlit wall beneath palm shadows" side="right">
-<h2>What it is.<br />How it gets done.</h2><p>Categories and FLY types help organize your Ask.</p><a class="min-link" href="/explore/#fly-types">Explore categories &amp; FLY types ↗</a>
+<h2>Shape your FLY.</h2><p>Categories and FLY types help organize your Ask.</p><a class="min-link" href="/explore/#fly-types">Explore categories &amp; FLY types ↗</a>
 </EditorialSection>
 <hr class="min-divider" /><EditorialSection slotName="guide-livetime" image="/campaign/fly-editorial-design.webp" alt="Three people reviewing design sketches together in a sunlit studio" position="center 75%" side="left">
-<h2>Where the FLY happens.</h2><p>LiveTime connects plans, materials, progress, updates, files, review and completion.</p><div class="min-flow" aria-label="LiveTime progress"><span>Plan</span><span>In progress</span><span>Review</span><span>Complete</span></div><a class="min-link" href="/livetime/">Explore LiveTime ↗</a>
+<h2>Go live.</h2><p>LiveTime connects plans, materials, progress, updates, files, review and completion.</p><div class="min-flow" aria-label="LiveTime progress"><span>Plan</span><span>In progress</span><span>Review</span><span>Complete</span></div><a class="min-link" href="/livetime/">Explore LiveTime ↗</a>
 </EditorialSection>
 <hr class="min-divider" /><section class="min-section min-close"><h2>Ready when you are.</h2><a class="min-cta" href={appStoreUrl} target="_blank" rel="noopener noreferrer">Download FLY</a></section>
 </main>

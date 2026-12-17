@@ -13,22 +13,22 @@ const ways = [
 const categories = [["Home","/flyhome.svg"],["Events","/category-icons/Events.svg"],["Business","/category-icons/Business.svg"],["Photo & Video","/category-icons/Photo.svg"],["Technology","/category-icons/Technology.svg"],["Collabs","/category-icons/Collabs.svg"],["Pets","/category-icons/Pets.svg"],["Gaming","/category-icons/Gaming.svg"],["Education","/category-icons/Education.svg"]];
 ---
 <MinimalLayout title="Explore FLY — FLY Unlimited" description="Explore the marketplace around you.">
-<main class="fly-campaign" id="main">
+<main class="fly-campaign page-explore" id="main">
 <section class="min-hero" aria-labelledby="explore-title">
   <div class="min-copy"><h1 id="explore-title">Whatever you need. Start with the Ask.</h1><p>One marketplace for everyday needs, ideas and opportunities.</p><a class="min-cta" href={appStoreUrl} target="_blank" rel="noopener noreferrer">Download FLY</a><a class="min-link" href="/how-it-works/">See how FLY works ↗</a></div>
   <div class="min-photo"><img src="/campaign/fly-editorial-flowers.webp" alt="A florist arranging flowers" fetchpriority="high" /></div>
 </section>
 <EditorialSection slotName="explore-types" image="/campaign/fly-editorial-camera.webp" alt="Two people examining a vintage camera in a workshop" position="center 75%" side="left" id="ways" dense={true}>
-<h2>One marketplace.<br />Six ways to FLY.</h2><p>Start with what you need. FLY adapts to how it needs to happen.</p>
+<h2>Six ways to FLY.</h2>
 <div class="min-rows" id="fly-types">{ways.map(([name,description,example])=><article class="min-row"><h3>{name}</h3><div><p>{description}</p><p class="example">“{example}”</p></div></article>)}</div>
 </EditorialSection>
 <hr class="min-divider" />
 <EditorialSection slotName="explore-categories" image="/campaign/fly-editorial-cafe.webp" alt="A man working on a laptop in a sunlit café" side="right">
-<h2>Discover categories.</h2><p>Categories help your Service Ask reach the right people and opportunities. Collaboration can start with a Service FLY.</p><div class="min-category-list">{categories.map(([name,icon])=><span><img src={icon} alt="" loading="lazy" />{name}</span>)}</div><a class="min-link" href="/how-it-works/#ask">Ask first ↗</a>
+<h2>Service categories.</h2><p>Find the right people for your Service Ask.</p><div class="min-category-list">{categories.map(([name,icon])=><span><img src={icon} alt="" loading="lazy" />{name}</span>)}</div><a class="min-link" href="/how-it-works/#ask">Ask first ↗</a>
 </EditorialSection>
 <hr class="min-divider" />
 <EditorialSection slotName="explore-features" image="/campaign/fly-editorial-work.webp" alt="A woman working in a bright creative studio" side="left" id="features" dense={true}>
-<h2>More than the match.</h2><p>The connection is only the beginning.</p>
+<h2>More than the match.</h2>
 <div class="min-rows">
 <article class="min-row"><h3>LiveTime.</h3><div><p>Keep the plan, progress, files, routes, updates and completion connected.</p><a class="min-link" href="/livetime/">Explore LiveTime ↗</a></div></article>
 <article class="min-row"><h3>Early Pay.</h3><p>When available and eligible, funds can be made available earlier so the FLY can keep moving. Availability and eligibility may vary.</p></article>

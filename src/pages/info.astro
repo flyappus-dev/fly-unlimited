@@ -5,24 +5,24 @@ const appStoreUrl = "https://apps.apple.com/us/app/fly-unlimited/id6758623880";
 const contactEmail = "hello@fly-unlimited.com";
 ---
 <MinimalLayout title="About FLY Unlimited" description="A social marketplace built for real life.">
-<main class="fly-campaign" id="main">
+<main class="fly-campaign page-info" id="main">
 <section class="min-hero" id="about" aria-labelledby="info-hero-title"><div class="min-copy"><h1 id="info-hero-title">Built for real life.</h1><p>Start with what you need, not the category or app you think it belongs in.</p><a class="min-cta" href={appStoreUrl} target="_blank" rel="noopener noreferrer">Download FLY</a><a class="min-link" href="#contact">Contact ↗</a></div><div class="min-photo"><img src="/campaign/fly-editorial-design.webp" alt="People reviewing design sketches together" fetchpriority="high" /></div></section>
 <EditorialSection slotName="about-life" image="/campaign/fly-editorial-connection.webp" alt="Two people examining a vintage camera together" side="left">
-<h2>Life doesn’t happen in separate apps.</h2><p>One day you need a photographer. The next, a ride. Then somewhere to stay, something delivered, something rented, or someone to help build an idea. Real life moves between needs. FLY was built so the marketplace can move with it.</p>
+<h2>Life, connected.</h2><p>A photographer today. A ride tomorrow. A place to stay or someone to build an idea with. FLY moves with real life.</p>
 </EditorialSection>
-<hr class="min-divider" /><EditorialSection slotName="about-person" image="/campaign/fly-editorial-design.webp" alt="Three people reviewing design sketches together in a sunlit studio" position="center 75%" side="right" id="start-with-person" dense={true}>
+<hr class="min-divider" /><EditorialSection slotName="about-person" image="/campaign/fly-editorial-work.webp" alt="A woman working in a bright creative studio" position="center 75%" side="right" id="start-with-person" dense={true}>
 <h2>Start with the person.</h2><p>Say what you need. FLY helps give the Ask structure and somewhere to go.</p>
 <div class="min-rows">
-<article class="min-row"><h3>Keep the experience connected.</h3><p>Finding someone is not the finish. The request, people, work, LiveTime and completion can stay connected to the same FLY.</p></article>
-<article class="min-row"><h3>Make the next connection easier.</h3><p>A useful connection should not disappear after one interaction. Profiles and repeat connections can become part of the FLY Network around you.</p></article>
+<article class="min-row"><h3>Stay connected.</h3><p>Finding someone is not the finish. The request, people, work, LiveTime and completion can stay connected to the same FLY.</p></article>
+<article class="min-row"><h3>Build your network.</h3><p>A useful connection should not disappear after one interaction. Profiles and repeat connections can become part of the FLY Network around you.</p></article>
 <article class="min-row"><h3>Early Pay.</h3><p>When available and eligible, funds can become available earlier.</p></article>
 </div>
 </EditorialSection>
 <hr class="min-divider" /><EditorialSection slotName="about-business" image="/campaign/fly-editorial-cafe.webp" alt="A man working on a laptop in a sunlit café" side="left">
-<h2>Built for people.<br />Useful for businesses.</h2><p>Get something done, discover an opportunity, offer what you can do or source people, services, deliveries, rentals and purchases through the same network.</p><a class="min-link" href="/livetime/">Discover LiveTime ↗</a>
+<h2>People and businesses.</h2><p>Find opportunities, offer your skills and get things done through one network.</p><a class="min-link" href="/livetime/">Discover LiveTime ↗</a>
 </EditorialSection>
 <hr class="min-divider" /><EditorialSection slotName="about-contact" image="/campaign/fly-editorial-flowers.webp" alt="A florist arranging flowers" side="right" id="contact">
-<h2>Let’s talk.</h2><p>Questions about FLY, partnerships, business, press or support? Reach us directly.</p><a class="min-link" href={`mailto:${contactEmail}`}>{contactEmail}</a>
+<h2>Let’s talk.</h2><p>For questions, partnerships, press or support.</p><a class="min-link" href={`mailto:${contactEmail}`}>{contactEmail}</a>
 </EditorialSection>
 </main>
 </MinimalLayout>

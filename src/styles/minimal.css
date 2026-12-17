@@ -101,3 +101,38 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-se
 .min-hero:has(#explore-title) .min-copy,.min-hero:has(#livetime-title) .min-copy{grid-column:2;grid-row:1}
 .min-hero:has(#explore-title) .min-photo,.min-hero:has(#livetime-title) .min-photo{grid-column:1;grid-row:1}
 }
+
+/* V4.2 editorial — content only; heroes remain unchanged. */
+.fly-campaign .editorial-copy h2,.fly-campaign .editorial-section--dense .editorial-copy h2{font-size:clamp(25px,2.6vw,38px);letter-spacing:-.04em;line-height:1.14;max-width:24ch}
+.fly-campaign .editorial-copy > p{font-size:17px;line-height:1.6;margin-top:14px;max-width:46ch}
+.fly-campaign .editorial-copy .min-row h3{font-size:19px;letter-spacing:-.025em;line-height:1.25}
+.fly-campaign .editorial-copy .min-link{font-size:14px;margin-top:18px}
+.fly-campaign .min-section h2{font-size:clamp(26px,3vw,42px);letter-spacing:-.04em}
+.fly-campaign .min-section.min-close{padding:64px 24px 80px}
+.fly-campaign .min-step h3{font-size:clamp(24px,3vw,36px)}
+.fly-campaign .min-step .min-quote,.fly-campaign .editorial-copy .min-quote{font-size:clamp(20px,2.2vw,28px)!important}
+.fly-campaign .editorial-section{padding-block:clamp(44px,6vw,84px)}
+@media(min-width:761px){
+ .page-index .editorial-section{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}
+ .page-index .editorial-section--right{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}
+ .page-index .editorial-media{aspect-ratio:5/4}
+ .page-explore .editorial-section{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,70px)}
+ .page-explore .editorial-section--right{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+ .page-explore .editorial-copy .min-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+ .page-explore .editorial-copy .min-row:last-child{border-bottom:0}
+ .page-explore .editorial-media{aspect-ratio:4/5}
+ .page-how-it-works .editorial-section{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);max-width:1080px}
+ .page-how-it-works .editorial-section--right{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+ .page-how-it-works .editorial-media{aspect-ratio:5/4}
+ .page-info .editorial-section{max-width:1120px;gap:clamp(40px,9vw,130px)}
+ .page-info .editorial-media{aspect-ratio:4/5}
+ .page-info .editorial-section--right .editorial-media{aspect-ratio:5/4}
+}
+.page-how-it-works .min-section.compact{padding:42px 24px 24px}
+.page-how-it-works .min-step-label{font-variant-numeric:tabular-nums;letter-spacing:.08em}
+.page-livetime .editorial-copy .min-row{position:relative;padding-left:22px;border-top:0;border-bottom:0;border-left:1px solid #ddd}
+.page-livetime .editorial-copy .min-row::before{content:"";position:absolute;left:-4px;top:23px;width:7px;height:7px;border-radius:50%;background:#111}
+.page-livetime .editorial-copy .min-flow{font-size:16px;letter-spacing:0}
+.page-info .editorial-copy .min-row{border-top:0;border-bottom:0;padding:12px 0}
+.page-info .editorial-copy > p{line-height:1.75}
+@media(max-width:760px){.fly-campaign .editorial-section{padding-block:44px}.fly-campaign .editorial-copy h2{font-size:28px}.page-index .editorial-media,.page-how-it-works .editorial-media{aspect-ratio:5/4}}
